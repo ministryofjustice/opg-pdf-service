@@ -4,7 +4,7 @@ RUN apk update && \
   apk add --no-cache chromium \
     ttf-liberation
 
-RUN npm install -g npm@12.1.0
+RUN npm install -g npm@12.2.3
 
 ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true \
     PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser \
